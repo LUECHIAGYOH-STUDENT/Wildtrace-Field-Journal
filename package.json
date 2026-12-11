@@ -1,0 +1,16 @@
+{
+  "name": "wildtrace-mern-project",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "build": "cd client && npm run build",
+    "test": "cd server && npm test && cd .. && npm run lint",
+    "lint": "cd client && npm run lint && cd ../server && npm run lint",
+    "format": "prettier --write client/src client/index.html server/src server/test docs README.md package.json server/package.json client/package.json"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prettier": "^3.10.1"
+  }
+}

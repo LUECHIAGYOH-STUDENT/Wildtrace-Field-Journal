@@ -1,0 +1,24 @@
+{
+  "name": "wildtrace-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test",
+    "lint": "node --check src/index.js && node --check src/models/Observation.js && node --check src/routes/health.js && node --check src/routes/observations.js && node --check src/routes/insights.js && node --check src/validation/observation.js && node --check test/observation.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mongoose": "^9.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "overrides": {
+    "minimatch": "^11.0.9"
+  }
+}
